@@ -1,0 +1,42 @@
+{
+    "name": "arjan-brinkman/craft-asset-cleanup",
+    "description": "Cleans up unused assets that have no relation with other elements or entries.",
+    "type": "craft-plugin",
+	"version": "1.0.0",
+    "require": {
+        "php": ">=8.2",
+        "craftcms/cms": "^4.0.0"
+    },
+    "require-dev": {
+        "craftcms/ecs": "dev-main",
+        "craftcms/phpstan": "dev-main"
+    },
+    "autoload": {
+        "psr-4": {
+            "arjanbrinkman\\craftassetcleanup\\": "src/"
+        }
+    },
+    "extra": {
+        "handle": "_asset-cleanup",
+        "name": "Asset Cleanup",
+        "developer": "Arjan Brinkman",
+        "documentationUrl": "",
+        "class": "arjanbrinkman\\craftassetcleanup\\AssetCleanup"
+    },
+    "scripts": {
+        "check-cs": "ecs check --ansi",
+        "fix-cs": "ecs check --ansi --fix",
+        "phpstan": "phpstan --memory-limit=1G"
+    },
+    "config": {
+        "sort-packages": true,
+        "platform": {
+            "php": "8.2"
+        },
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true,
+            "craftcms/plugin-installer": true
+        }
+    }
+}
+
